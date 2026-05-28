@@ -5,3 +5,5 @@ dist/
 backend/uploads/
 .DS_Store
 .vercel
+
+.vercel
